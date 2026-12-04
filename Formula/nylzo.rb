@@ -1,28 +1,28 @@
 class Nylzo < Formula
   desc "Send secrets and files through encrypted links that expire"
   homepage "https://nylzo.com"
-  version "0.16.1"
+  version "0.16.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/misaon/nylzo/releases/download/v0.16.1/nylzo_0.16.1_darwin_arm64.tar.gz"
-      sha256 "af4f5b36069b9cb39718df1e1873a746e9840b31ddaf0f6e5464704a440722d0"
+      url "https://github.com/misaon/nylzo/releases/download/v0.16.2/nylzo_0.16.2_darwin_arm64.tar.gz"
+      sha256 "4b18b743f58f417f4557ad353d6ef1f2f0bfec13b300453529ff95cc60599e09"
     end
     on_intel do
-      url "https://github.com/misaon/nylzo/releases/download/v0.16.1/nylzo_0.16.1_darwin_amd64.tar.gz"
-      sha256 "b1fed9954ee3d17a6a17751a676d140869d31be9a3a542ee7d87b79469f2163b"
+      url "https://github.com/misaon/nylzo/releases/download/v0.16.2/nylzo_0.16.2_darwin_amd64.tar.gz"
+      sha256 "370475a95e5995f278f7c30e2c11d632562a3e8293a56caebc4efc7e7c664558"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/misaon/nylzo/releases/download/v0.16.1/nylzo_0.16.1_linux_arm64.tar.gz"
-      sha256 "46f8683b22849494b06b9c9e3c838e25eeab288cffb3ce3d67b88e69125a622a"
+      url "https://github.com/misaon/nylzo/releases/download/v0.16.2/nylzo_0.16.2_linux_arm64.tar.gz"
+      sha256 "0a3cc55759b594e4a7b708c84478249969f6d38501ddba8cdf2da2cfb053d428"
     end
     on_intel do
-      url "https://github.com/misaon/nylzo/releases/download/v0.16.1/nylzo_0.16.1_linux_amd64.tar.gz"
-      sha256 "65cf886ab763d4125b42f711b2f321c9cd8c2af5fd5c2ece1e721421e2a13f81"
+      url "https://github.com/misaon/nylzo/releases/download/v0.16.2/nylzo_0.16.2_linux_amd64.tar.gz"
+      sha256 "e043a26af7c5a17421eda07bc6de907fe4dd37640ddd4cd88cbf8e11eca65f5d"
     end
   end
 
